@@ -1,6 +1,9 @@
 # Personal Portfolio Website
 
-A professional portfolio website showcasing my educational background, technical skills, web development projects, and graphic design interests.
+A personal portfolio website created using Wix AI to showcase my projects, skills, educational background, and graphic design interests.
+
+## Live Website
+https://chugyogita06.wixsite.com/yogita-chug
 
 ## Features
 - About Me section
@@ -9,15 +12,5 @@ A professional portfolio website showcasing my educational background, technical
 - Contact information
 - Responsive design
 
-## Technologies Used
+## Tools Used
 - Wix AI Website Builder
-- HTML
-- CSS
-
-## Live Website
-https://chugyogita06.wixsite.com/yogita-chug
-
-## Author
-Yogita Chug
-B.Sc. Computer Science Student
-St. Mira's College for Girls, Pune
